@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Input texts and test images provided with the labs (download them, see README)
+01-compression/*_iso.txt
+01-compression/*.bmp
+
+# Lab reports and archives
+*.docx
+*.pdf
+*.zip
+*.7z
+
+# Office lock files and OS clutter
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
